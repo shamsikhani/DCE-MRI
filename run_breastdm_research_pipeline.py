@@ -18,8 +18,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--roi-output-dir", default="outputs/breastdm_roi_research", help="Output directory for the ROI stage-2 model.")
     parser.add_argument("--analysis-output-dir", default="outputs/breastdm_research_study", help="Output directory for the final study analysis.")
     parser.add_argument("--epochs-channel", type=int, default=15, help="Epochs for channel-model training.")
-    parser.add_argument("--epochs-union", type=int, default=10, help="Epochs for union-model training.")
-    parser.add_argument("--epochs-roi", type=int, default=10, help="Epochs for ROI-stage training.")
+    parser.add_argument("--epochs-union", type=int, default=15, help="Epochs for union-model training.")
+    parser.add_argument("--epochs-roi", type=int, default=15, help="Epochs for ROI-stage training.")
     return parser.parse_args()
 
 
@@ -106,3 +106,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
