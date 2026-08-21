@@ -1,7 +1,8 @@
-matplotlib
-monai
-numpy
-pillow
-scipy
-torch
-tqdm
+matplotlib==3.10.9
+monai==1.5.2
+numpy==2.4.2
+pillow==12.1.0
+scipy==1.17.1
+torch==2.5.1
+tqdm==4.67.3
+
